@@ -563,6 +563,62 @@ textarea{
     }
 
     /* FOOTER */
+
+    .site-footer {
+        width: 100%;
+        max-width: 900px;
+        margin: 28px auto 0;
+        padding: 18px 20px;
+        box-sizing: border-box;
+        text-align: center;
+        color: #eaf1ff;
+        background: linear-gradient(
+            135deg,
+            #173b78 0%,
+            #2456a6 55%,
+            #3478c8 100%
+        );
+        border-radius: 16px 16px 0 0;
+        box-shadow: 0 -5px 22px rgba(23, 59, 120, 0.12);
+    }
+    
+    .site-footer .footer-credit {
+        margin: 0 0 7px;
+        font-size: 15px;
+        font-weight: 700;
+        letter-spacing: 0.2px;
+    }
+    
+    .site-footer .footer-credit span {
+        color: #ffe08a;
+        font-weight: 800;
+    }
+    
+    .site-footer .footer-note {
+        margin: 0;
+        color: rgba(234, 241, 255, 0.88);
+        font-size: 12px;
+        line-height: 1.5;
+    }
+    
+    @media (max-width: 500px) {
+        .site-footer {
+            margin-top: 22px;
+            padding: 16px 12px;
+            border-radius: 13px 13px 0 0;
+        }
+    
+        .site-footer .footer-credit {
+            font-size: 14px;
+        }
+    
+        .site-footer .footer-note {
+            font-size: 11px;
+        }
+    }
+
+
+    
     footer {
         padding: 20px 0 4px;
         color: var(--ui-muted);
@@ -3395,11 +3451,14 @@ updateModeColor();
 
 </script>
 
-<footer>
-    </br>
-    </br>
-    <p></p>
-    <p>© 2026 All Rights Reserved</p>
+<footer class="site-footer">
+    <p class="footer-credit">
+        Designed &amp; Developed by <span>CSM</span>
+    </p>
+
+    <p class="footer-note">
+        © 2027 All Rights Reserved
+    </p>
 </footer>
 
 </body>
